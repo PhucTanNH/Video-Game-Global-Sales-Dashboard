@@ -1,0 +1,74 @@
+{
+  "holdout": {
+    "n_test": {
+      "ungrouped": 2090,
+      "grouped": 1966
+    },
+    "later_versions": 124,
+    "later_titles": 89,
+    "ungrouped": {
+      "median": 1.2803875945761494,
+      "RF|original": 0.9689675264245335,
+      "GB|original": 0.9828818012579855,
+      "CatBoost|original": 0.9845874501890112,
+      "LightGBM|original": 0.964306738094499,
+      "XGBoost|original": 0.9564464362883316,
+      "RF|rebuilt_g2": 1.086959750059355,
+      "GB|rebuilt_g2": 1.0520139805999555,
+      "CatBoost|rebuilt_g2": 1.1095738527035137,
+      "LightGBM|rebuilt_g2": 1.078555619026137,
+      "XGBoost|rebuilt_g2": 1.063538302677703
+    },
+    "later_rmse_RF|original": 0.42047468800588594,
+    "later_rmse_RF|rebuilt_g2": 0.393880945078138,
+    "grouped": {
+      "median": 1.315394761056951,
+      "RF|original": 0.9963154592518731,
+      "GB|original": 1.0359911363463938,
+      "CatBoost|original": 1.0224138488395578,
+      "LightGBM|original": 1.0192861422940747,
+      "XGBoost|original": 1.0197011080702048,
+      "RF|rebuilt_g2": 1.1191326997528006,
+      "GB|rebuilt_g2": 1.0886920214347389,
+      "CatBoost|rebuilt_g2": 1.1497379905356548,
+      "LightGBM|rebuilt_g2": 1.1065809874974633,
+      "XGBoost|rebuilt_g2": 1.104084220799735
+    }
+  },
+  "final": {
+    "n_test": {
+      "ungrouped": 1544,
+      "grouped": 1433
+    },
+    "later_versions": 111,
+    "later_titles": 74,
+    "ungrouped": {
+      "median": 1.0703976066254213,
+      "RF|original": 0.7976190527455541,
+      "GB|original": 0.7647520098060814,
+      "CatBoost|original": 0.7823633202778808,
+      "LightGBM|original": 0.7666616564593287,
+      "XGBoost|original": 0.9154890117034216,
+      "RF|rebuilt_g2": 0.9806510721984546,
+      "GB|rebuilt_g2": 0.9470399945492599,
+      "CatBoost|rebuilt_g2": 0.9920649406779575,
+      "LightGBM|rebuilt_g2": 0.947729417548429,
+      "XGBoost|rebuilt_g2": 0.8909379469701948
+    },
+    "later_rmse_RF|original": 0.7568861288092578,
+    "later_rmse_RF|rebuilt_g2": 1.2744171119079204,
+    "grouped": {
+      "median": 1.0311463211008844,
+      "RF|original": 0.7889413363505936,
+      "GB|original": 0.753180710045758,
+      "CatBoost|original": 0.7728207165370865,
+      "LightGBM|original": 0.7717325343045298,
+      "XGBoost|original": 0.7961155205313792,
+      "RF|rebuilt_g2": 0.948125741621018,
+      "GB|rebuilt_g2": 0.8984888379747501,
+      "CatBoost|rebuilt_g2": 0.8488369527534304,
+      "LightGBM|rebuilt_g2": 0.9075317282943192,
+      "XGBoost|rebuilt_g2": 0.8403178222954064
+    }
+  }
+}
